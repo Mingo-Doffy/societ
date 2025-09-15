@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocieTech - Solutions Professionnelles</title>
+    <!--
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    -->
+    <link rel="stylesheet" href="styles/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles/App.css">
+    <link rel="stylesheet" href="styles/bootstrap/icon/bootstrap-icons.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                SocieTech
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 text-center text-lg-start mb-5 mb-lg-0">
+                    <h1 class="display-3 fw-bold mb-4">Transformez votre vision en réalité digitale</h1>
+                    <p class="lead mb-5">SocieTech crée des solutions innovantes sur mesure pour propulser votre entreprise à l'ère numérique.</p>
+                    <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                        <a href="#services" class="btn btn-primary btn-lg d-flex align-items-center gap-2">
+                            Nos Services <i class="bi bi-arrow-down"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline-dark btn-lg d-flex align-items-center gap-2">
+                            Contactez-nous <i class="bi bi-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image-container">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Solutions digitales" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Nos domaines d'intervention</h2>
+            <div class="row g-4">
+                <!-- Négoces -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="text-primary mb-3">
+                                <i class="bi bi-cart-check fs-1"></i>
+                            </div>
+                            <h3 class="h4">Négoces</h3>
+                            <p class="text-muted">Achat, vente et distribution de biens et services</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Expertise & Conseil -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="text-primary mb-3">
+                                <i class="bi bi-graph-up fs-1"></i>
+                            </div>
+                            <h3 class="h4">Expertise & Conseil</h3>
+                            <p class="text-muted">Audit, accompagnement et solutions adaptées aux entreprises</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Intermédiation commerciale -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="text-primary mb-3">
+                                <i class="bi bi-people fs-1"></i>
+                            </div>
+                            <h3 class="h4">Intermédiation commerciale</h3>
+                            <p class="text-muted">Mise en relation acheteurs/vendeurs, représentation et prospection commerciale</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mise à disposition de personnel -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="text-primary mb-3">
+                                <i class="bi bi-person-badge fs-1"></i>
+                            </div>
+                            <h3 class="h4">Mise à disposition de personnel</h3>
+                            <p class="text-muted">Recrutement et placement de main-d'œuvre qualifiée et non qualifiée</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sous-traitance -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="text-primary mb-3">
+                                <i class="bi bi-briefcase fs-1"></i>
+                            </div>
+                            <h3 class="h4">Sous-traitance</h3>
+                            <p class="text-muted">Externalisation de tâches et gestion de projets spécifiques</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Formation professionnelle -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="text-primary mb-3">
+                                <i class="bi bi-book fs-1"></i>
+                            </div>
+                            <h3 class="h4">Formation professionnelle</h3>
+                            <p class="text-muted">Développement des compétences, bureautique, gestion, communication</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Nos Réalisations</h2>
+            <p class="text-center mb-5">Découvrez nos projets récents et nos succès clients</p>
+            
+            <div class="row g-4">
+                <!-- Projet 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-item overflow-hidden rounded-4 shadow-sm">
+                        <div class="portfolio-image-container">
+                            <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Site e-commerce" class="img-fluid portfolio-image">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3 class="h4 text-white">Site e-commerce</h3>
+                                    <p class="text-white-50 mb-2">Plateforme e-commerce complète avec paiement en ligne</p>
+                                    <span class="badge bg-primary">Web</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-item overflow-hidden rounded-4 shadow-sm">
+                        <div class="portfolio-image-container">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Application mobile" class="img-fluid portfolio-image">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3 class="h4 text-white">Application mobile</h3>
+                                    <p class="text-white-50 mb-2">Application de fitness avec suivi personnalisé</p>
+                                    <span class="badge bg-primary">Mobile</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-item overflow-hidden rounded-4 shadow-sm">
+                        <div class="portfolio-image-container">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Dashboard analytique" class="img-fluid portfolio-image">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3 class="h4 text-white">Dashboard analytique</h3>
+                                    <p class="text-white-50 mb-2">Tableau de bord de données en temps réel</p>
+                                    <span class="badge bg-primary">Web</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline-primary btn-lg">Voir tous les projets</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section id="mission" class="section mission-section text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title text-white">Notre mission</h2>
+                    <p class="lead mb-4">Apporter aux entreprises et aux particuliers des solutions fiables et pratiques pour améliorer leur performance et favoriser l'employabilité.</p>
+                    <div class="d-flex flex-wrap gap-3 justify-content-center">
+                        <div class="d-flex align-items-center gap-2">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Basé à Abidjan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Contactez-nous</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow-sm">
+                        <div class="card-body p-4 p-md-5">
+                            <div class="text-center mb-4">
+                                <h3>Restons en contact</h3>
+                                <p class="text-muted">Discutons de votre projet</p>
+                            </div>
+                            <div class="row text-center">
+                                <div class="col-md-4 mb-3">
+                                    <div class="contact-info-item">
+                                        <i class="bi bi-telephone text-primary fs-1 mb-3"></i>
+                                        <h4>Téléphone</h4>
+                                        <p class="text-muted">+225 01 23 45 67 89</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <div class="contact-info-item">
+                                        <i class="bi bi-envelope text-primary fs-1 mb-3"></i>
+                                        <h4>Email</h4>
+                                        <p class="text-muted">societech0@gmail.com</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <div class="contact-info-item">
+                                        <i class="bi bi-geo-alt text-primary fs-1 mb-3"></i>
+                                        <h4>Adresse</h4>
+                                        <p class="text-muted">Faya 225; Riviera 5, Côte d'Ivoire</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-center mt-5">
+                                <h4 class="mb-3">Suivez-nous</h4>
+                                <div class="social-icons d-flex justify-content-center gap-3">
+                                    <a href="#" class="text-dark"><i class="bi bi-facebook fs-3"></i></a>
+                                    <a href="#" class="text-dark"><i class="bi bi-twitter fs-3"></i></a>
+                                    <a href="#" class="text-dark"><i class="bi bi-linkedin fs-3"></i></a>
+                                    <a href="#" class="text-dark"><i class="bi bi-instagram fs-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-code-square fs-3 text-primary me-2"></i>
+                        <span class="fs-4 fw-bold">SocieTech</span>
+                    </div>
+                    <p class="text-muted">
+                        Votre partenaire digital pour des solutions innovantes et sur mesure.
+                    </p>
+                    <div class="social-icons d-flex gap-3 mt-4">
+                        <a href="#" class="text-white-50"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-twitter fs-5"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-linkedin fs-5"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-instagram fs-5"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h3 class="h5 mb-4">Liens rapides</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#accueil" class="text-white-50 text-decoration-none">Accueil</a></li>
+                        <li class="mb-2"><a href="#services" class="text-white-50 text-decoration-none">Services</a></li>
+                        <li class="mb-2"><a href="#portfolio" class="text-white-50 text-decoration-none">Portfolio</a></li>
+                        <li class="mb-2"><a href="#contact" class="text-white-50 text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h3 class="h5 mb-4">Contact</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-3 d-flex align-items-start gap-2">
+                            <i class="bi bi-geo-alt text-primary mt-1"></i>
+                            <span class="text-white-50">Faya 225; Riviera 5, Côte d'Ivoire</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center gap-2">
+                            <i class="bi bi-envelope text-primary"></i>
+                            <a href="mailto:societech0@gmail.com" class="text-white-50 text-decoration-none">societech0@gmail.com</a>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center gap-2">
+                            <i class="bi bi-telephone text-primary"></i>
+                            <a href="tel:+2250123456789" class="text-white-50 text-decoration-none">+225 01 23 45 67 89</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0 text-white-50">&copy; 2025 SocieTech - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <!--  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>  -->
+    <script src="styles/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
